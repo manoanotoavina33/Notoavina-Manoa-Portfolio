@@ -1,0 +1,74 @@
+[
+  {
+    "id": "portfolio",
+    "title": "Mon portfolio",
+    "description": "Portfolio : mes informations.",
+    "stack": "React, Tailwind Css",
+    "link": "",
+    "screenshot": "/projects/portfolio.png"
+  },
+  {
+    "id": "gestionnaire-task",
+    "title": "Andraikitro",
+    "description": "Application de gestionnaire de taches.",
+    "stack": "React,Capacitor,Github Actions,CSS",
+    "link": "",
+    "screenshot": "/projects/todo.jpg"
+  },
+  {
+    "id": "hotel-management-system",
+    "title": "Hotel Management System",
+    "description": "Application professionnelle de gestion hôtelière permettant de gérer les clients, chambres, réservations, check-in/check-out, paiements, facturation, tableaux de bord et rapports.",
+    "stack": "Microsoft Access 2016, VBA, SQL",
+    "link": "",
+    "screenshot": "/projects/hotel.png"
+  },
+  {
+    "id": "resto-kou",
+    "title": "Resto-Kou (en developpement)",
+    "description": "Application de gestion de restaurant fonctionnant en mode hors ligne et en ligne avec gestion des commandes, caisse, menus, stocks, clients, employés, paiements, statistiques et rapports.",
+    "stack": "React, Node.js, Express, TypeScript, SQL",
+    "link": "",
+    "screenshot": ""
+  },
+  {
+    "id": "school-management-system",
+    "title": "E-Sekooly (en maintenance)",
+    "description": "Application complète de gestion d'établissement scolaire avec administration des élèves, enseignants, classes, emplois du temps, présences, notes, paiements, examens et tableaux de bord.",
+    "stack": "React, Node.js, Express, TypeScript, SQL",
+    "link": "",
+    "screenshot": ""
+  },
+  {
+    "id": "smart-alert",
+    "title": "Safe Alert (en développemnt)",
+    "description": "Application de sécurité permettant d'envoyer rapidement des alertes d'urgence, de partager la localisation et de contacter automatiquement les numéros d'urgence.",
+    "stack": "React, Node.js, Express, TypeScript, Neon PostgreSQL",
+    "link": "",
+    "screenshot": ""
+  },
+  {
+    "id": "Mpianatra-midev",
+    "title": "Mpianatra-midev",
+    "description": "Site web pour convertir un fichier word ou pdf en présentation Powerpoint avec un design moderne et responsive.",
+    "stack": "Html,Css,Python,GroqAPI",
+    "link": "https://mpianatra-midev.infinityfree.me/front/upload.html?i=1",
+    "screenshot": "/projects/mpianatra.png"
+  },
+  {
+    "id": "tia-info",
+    "title": "Back-Office plateforme TIA INFO",
+    "description": "Module administrateur du plateforme e-learning TIA INFO.",
+    "stack": "PHP,Tailwind Css,MySql",
+    "link": "https://tiainfos.com/",
+    "screenshot": ""
+  },
+  {
+    "id": "mnp",
+    "title": "Logiciel Madagascar National's Park",
+    "description": "Logiciel de gestion des aires protégés.",
+    "stack": "React,Node.js,Electron,SQQLite",
+    "link": "",
+    "screenshot": ""
+  }
+]
